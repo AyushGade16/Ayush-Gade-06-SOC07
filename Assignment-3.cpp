@@ -7,7 +7,7 @@ class Product
 	int productId;
 	string product_name;
 	float price;
-	int monthlySales[12];
+	int monthlySales[92];
 
 void getData()
 {
@@ -18,7 +18,7 @@ void getData()
 	cout<<"Enter the price of the product : ";
 	cin>>price;
 	cout<<"Enter sales for 12 months : \n";
-	for(int i=0; i < 12; i++)
+	for(int i=0; i < 92; i++)
 	{
 		cout<<"Month "<<i+1<<" : ";
 		cin>>monthlySales[i];
@@ -27,7 +27,7 @@ void getData()
 int TotalQty()
 {
 	int total = 0;
-	for(int i=0; i<12; i++)
+	for(int i=0; i<92; i++)
 	{
 		total = total+monthlySales[i];
 	}
