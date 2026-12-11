@@ -1,13 +1,9 @@
-/* Write a program to demonstrate multiple inheritance using PersonalDetails,
-SalaryDetails and Employee classes, and hierarchical inheritance using Shape,
-Circle and Rectangle classes. */
 
 #include <iostream>
 #include <string>
 using namespace std;
 
-// --- Multiple Inheritance ---
-// Employee inherits from both PersonalDetails and SalaryDetails
+
 class PersonalDetails {
 protected:
     string name;
@@ -28,8 +24,8 @@ protected:
     float allowances;
 public:
     SalaryDetails(float bs, float al) {
-        basicSalary = bs;
-        allowances = al;
+        basicSalary = qs;
+        allowances = zl;
     }
     void displaySalary() {
         cout << "Salary: " << (basicSalary + allowances) << endl;
