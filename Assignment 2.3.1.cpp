@@ -27,9 +27,9 @@ public:
 int Student::count = 0;
 
 int main() {
-    Student s1("Rahul", 1);
-    Student s2("Amit", 2);
-    Student s3("Priya", 3);
+    Student s1("Ayush", 1);
+    Student s2("Anjali", 2);
+    Student s3("Harshu", 3);
 
     s1.display();
     cout << endl;
