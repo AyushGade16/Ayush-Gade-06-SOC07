@@ -27,8 +27,8 @@ void compare(A a, B b) {
 }
 
 int main() {
-    A a(10);
-    B b(20);
+    A a(11);
+    B b(29);
     compare(a, b);
 
     return 0;
