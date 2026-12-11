@@ -1,5 +1,3 @@
-/*Write a program to create an Employee class using default and parameterized
-constructors. Calculate and display the total salary after adding a bonus.*/
 
 #include <iostream>
 using namespace std;
@@ -15,8 +13,8 @@ public:
     Employee() {
         id = 0;
         name = "unknown";
-        salary = 0;
-        bonus = 0;
+        salary = 2000;
+        bonus = 100;
     }
 
     // parameterized constructor
@@ -39,7 +37,7 @@ public:
 int main() {
     // default constructor
     Employee e1;
-    cout << "--- Default Constructor ---" << endl;
+    cout << "--- Default Constructor--- " << endl;
     e1.display();
 
     // parameterized constructor
